@@ -1,0 +1,45 @@
+# Sources officielles mobilisées
+
+> Tout point juridique du skill renvoie ici. Vérifié au **2026-06-22**. Le droit évolue : revérifier la
+> version en vigueur sur Légifrance avant publication d'un document client.
+
+## Identification de l'éditeur / hébergeur
+- **LCEN** (loi n°2004-575 pour la confiance dans l'économie numérique) **art. 6** — identification de
+  l'éditeur et de l'hébergeur. https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000801164
+- **service-public.fr** F31228 — mentions obligatoires d'un site marchand (entreprise individuelle vs société).
+  https://entreprendre.service-public.gouv.fr/vosdroits/F31228
+
+## Information précontractuelle / vente / rétractation (Code de la consommation)
+- **L111-1 / L221-5** — information précontractuelle (caractéristiques, prix TTC, durée, résiliation…).
+  https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044142438
+- **L221-18** — délai de rétractation de **14 jours**.
+  https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032226842
+- **L221-21** (modifié par **ordonnance n°2026-2 du 5 janvier 2026**, transposant la directive UE
+  2023/2673, **en vigueur le 19 juin 2026**) — **fonctionnalité de rétractation en ligne obligatoire**
+  (« renoncer au contrat ici »), gratuite, visible, accessible pendant tout le délai.
+  https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053310520/2026-06-19 ·
+  Ordonnance : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053298845
+- **L221-28** — exceptions au droit de rétractation (dont **13°** : contenu numérique fourni
+  immédiatement avec accord exprès + renoncement).
+  https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563170
+- **Annexe R221-1** — modèle de **formulaire de rétractation**.
+  https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032887061
+- **L221-3** — extension de certaines protections conso entre professionnels (objet hors activité
+  principale **et** ≤ 5 salariés ; loi Hamon 2014).
+  https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032226882
+
+## Médiation de la consommation
+- **L612-1 / L616-1 / R616-1** — obligation d'adhérer à un médiateur et d'informer le consommateur.
+  https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032224762 ·
+  https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032808378
+
+## Données personnelles / cookies
+- **RGPD art. 13-14** + **CNIL** — information et transparence.
+  https://www.cnil.fr/fr/conformite-rgpd-information-des-personnes-et-transparence
+- **Art. 82 loi Informatique et Libertés** + lignes directrices/recommandation **CNIL cookies** —
+  consentement aux traceurs (refuser doit être aussi simple qu'accepter).
+  https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies
+
+## Merchant of Record (paiement)
+- **Lemon Squeezy — Merchant of Record** : https://docs.lemonsqueezy.com/help/payments/merchant-of-record
+- (Paddle MoR, à titre de comparaison : https://www.paddle.com/about/merchant-of-record)

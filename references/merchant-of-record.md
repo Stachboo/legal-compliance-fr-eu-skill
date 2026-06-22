@@ -1,0 +1,28 @@
+# Merchant of Record (Lemon Squeezy, Paddle…) — répartition des obligations
+
+> Sources : Lemon Squeezy MoR (https://docs.lemonsqueezy.com/help/payments/merchant-of-record) ;
+> LCEN art. 6 ; RGPD ; C. conso. Les lignes `[interpr.]` sont des lectures à faire confirmer par un juriste.
+
+## Fait sourcé
+Un **Merchant of Record** (MoR) est le **revendeur légal** du produit. Au checkout, le contrat de vente
+est conclu **entre le client final et le MoR**, pas avec l'éditeur du site. Le MoR collecte/remet la
+**TVA**, émet la **facture**, gère **remboursements et chargebacks**.
+
+## Répartition probable des obligations `[interprétation — à confirmer]`
+| Obligation | Probablement portée par | Raisonnement |
+|---|---|---|
+| TVA, facturation conforme | **MoR** | Le MoR est le vendeur légal et remet la TVA (doc fournisseur). |
+| Vendeur au sens C. conso (contrat, garanties) | **MoR** `[interpr.]` | Le client achète au MoR, partie contractante au checkout. |
+| Rétractation L221-28 + case de renoncement | **À configurer côté MoR** `[interpr.]` | C'est le vendeur (MoR) qui recueille le consentement exprès + renoncement. **Vérifier la case au checkout.** |
+| Bouton de rétractation en ligne (L221-21, 19/06/2026) | **MoR** si vendeur `[interpr.]` | Obligation pesant sur le pro qui conclut le contrat via l'interface. Vérifier que le MoR la fournit. |
+| Mentions légales du **site** (LCEN art. 6) | **Éditeur du site** | La LCEN vise l'éditeur du service en ligne, distinct du vendeur. |
+| RGPD (compte, email, analytics) | **Éditeur** (responsable de traitement) | Les données collectées par le site sont traitées par l'éditeur. |
+| Cookies/traceurs sur le site | **Éditeur** | Le dépôt a lieu sur le domaine de l'éditeur. |
+| Médiation de la consommation (L612-1) | **Incertitude** `[interpr.]` | Si le MoR est le vendeur, l'obligation peut peser sur lui ; mais l'éditeur reste prestataire → prudence. |
+
+## Règle d'honnêteté épistémique
+La frontière exacte **MoR ⇆ éditeur en droit français** n'est tranchée par **aucun texte unique** ; les
+CGU du MoR règlent la relation MoR↔éditeur, pas l'opposabilité au consommateur français. **À faire
+trancher par un juriste.** Approche pragmatique retenue dans `templates/cgv.md` : des CGV « miroir » qui
+**renvoient explicitement au MoR comme vendeur** (clause MoR), tout en publiant les mentions légales et
+la conformité RGPD côté éditeur.
