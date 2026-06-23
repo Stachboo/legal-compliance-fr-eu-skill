@@ -15,7 +15,7 @@
 - [ ] `{{EDITEUR_NOM}}`, `{{EDITEUR_STATUT}}`, `{{EDITEUR_ADRESSE}}`, `{{SIRET}}/{{RCS}}`, `{{TVA_INTRA}}`
 - [ ] `{{EMAIL_CONTACT}}` (cohérent avec le domaine), `{{TELEPHONE}}`, `{{DIRECTEUR_PUBLICATION}}`
 - [ ] Hébergeur(s) : `{{HEBERGEUR_NOM/ADRESSE/TEL}}`
-- [ ] Décision **pseudonymat** : un éditeur **professionnel** ne peut probablement pas rester anonyme (LCEN 6-III-1). `[interprétation]`
+- [ ] Décision **pseudonymat** : un éditeur **professionnel** ne peut probablement pas rester anonyme (LCEN art. 1-1 (II)). `[interprétation]`
 
 ## Vente / paiement 🧑‍💼
 - [ ] Prix **TTC** affichés ; durée/reconduction/résiliation des abonnements décrites

@@ -12,11 +12,13 @@
   - C. conso art. L221-28 — exceptions au droit de rétractation (13°, contenu numérique) :
     https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563170
   - C. conso art. L612-1 / L616-1 / R616-1 — médiation de la consommation :
-    https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032224762
-    https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032808378
-  - Lemon Squeezy — Merchant of Record : https://docs.lemonsqueezy.com/help/payments/merchant-of-record
-  ⚠️ Le rôle MoR de Lemon Squeezy déplace une partie des obligations « vendeur » sur LS — voir
-  00-README §3. Ces CGV sont rédigées en « miroir » et renvoient à LS comme vendeur légal.
+    L612-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032224805
+    L616-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032224762
+    R616-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032808378
+  - Merchant of Record (ex. Lemon Squeezy, Paddle…) ; source du MoR retenu = {{VENDEUR_MOR_SOURCE_URL}}
+    (ex. https://docs.lemonsqueezy.com/help/payments/merchant-of-record)
+  ⚠️ Le rôle MoR ({{VENDEUR_MOR}}) déplace une partie des obligations « vendeur » sur le MoR — voir
+  ../references/merchant-of-record.md. Ces CGV sont rédigées en « miroir » et renvoient au MoR comme vendeur légal.
   ⚠️ FAIRE VALIDER PAR UN JURISTE AVANT MISE EN LIGNE. Remplir les {{PLACEHOLDERS}}.
 -->
 
@@ -29,12 +31,12 @@ _Dernière mise à jour : {{DATE_MAJ}}_
 Les présentes CGV régissent la souscription aux abonnements payants du service **{{SITE_NOM}}**
 ({{SITE_URL}}), édité par **{{EDITEUR_NOM}}**, {{EDITEUR_ADRESSE}} — contact : {{EMAIL_CONTACT}}.
 
-> **Vendeur (Merchant of Record).** Les abonnements sont vendus via **Lemon Squeezy**, qui agit en
-> qualité de **Merchant of Record** : Lemon Squeezy est le **vendeur légal** au moment du paiement,
+> **Vendeur (Merchant of Record).** Les abonnements sont vendus via **{{VENDEUR_MOR}}**, qui agit en
+> qualité de **Merchant of Record** : {{VENDEUR_MOR}} est le **vendeur légal** au moment du paiement,
 > collecte et reverse la **TVA** applicable et émet la **facture** au client. Le contrat de vente est
-> conclu entre le client et Lemon Squeezy ; {{EDITEUR_NOM}} fournit le service applicatif.
-> Source : https://docs.lemonsqueezy.com/help/payments/merchant-of-record.
-> `[interprétation — répartition des obligations vendeur/éditeur à confirmer par un juriste, 00-README §3]`
+> conclu entre le client et {{VENDEUR_MOR}} ; {{EDITEUR_NOM}} fournit le service applicatif.
+> Source : {{VENDEUR_MOR_SOURCE_URL}}.
+> `[interprétation — répartition des obligations vendeur/éditeur à confirmer par un juriste, voir ../references/merchant-of-record.md]`
 
 ## Article 2 — Caractéristiques essentielles (information précontractuelle, art. L111-1 & L221-5)
 
@@ -45,21 +47,21 @@ Les présentes CGV régissent la souscription aux abonnements payants du service
 - **Pro (B2B)** : {{DESCRIPTION_PRO}} — **{{PRIX_PRO}} TTC / mois**.
 
 Les prix sont indiqués **toutes taxes comprises (TTC)**. La TVA applicable est déterminée et collectée
-par Lemon Squeezy en fonction du pays du client. _(Pour les offres libellées en USD, le montant exact
+par {{VENDEUR_MOR}} en fonction du pays du client. _(Pour les offres libellées en USD, le montant exact
 en euros dépend du taux de change appliqué au paiement.)_
 
 ## Article 3 — Commande et paiement
 
-La souscription s'effectue en ligne via la page de paiement Lemon Squeezy. Le paiement est exigible à
-la commande. Les moyens de paiement acceptés sont ceux proposés par Lemon Squeezy. La commande est
-confirmée par un e-mail récapitulatif et une facture émise par Lemon Squeezy.
+La souscription s'effectue en ligne via la page de paiement {{VENDEUR_MOR}}. Le paiement est exigible à
+la commande. Les moyens de paiement acceptés sont ceux proposés par {{VENDEUR_MOR}}. La commande est
+confirmée par un e-mail récapitulatif et une facture émise par {{VENDEUR_MOR}}.
 
 ## Article 4 — Durée, renouvellement et résiliation
 
 - L'abonnement est conclu pour la période choisie (mensuelle ou annuelle) et se **renouvelle
   automatiquement** par tacite reconduction pour des périodes identiques, sauf résiliation.
-- **Résiliation :** le client peut résilier à tout moment depuis son espace client (ou via Lemon
-  Squeezy / {{EMAIL_CONTACT}}). La résiliation prend effet **à la fin de la période en cours** ; les
+- **Résiliation :** le client peut résilier à tout moment depuis son espace client (ou via
+  {{VENDEUR_MOR}} / {{EMAIL_CONTACT}}). La résiliation prend effet **à la fin de la période en cours** ; les
   fonctionnalités premium restent actives jusqu'à cette date. Aucun remboursement au prorata sauf
   disposition légale impérative ou geste commercial.
 - {{À_VÉRIFIER : si une **reconduction tacite** d'un contrat d'au moins 12 mois est proposée à des
@@ -86,14 +88,16 @@ Pour les contrats conclus à distance, le consommateur dispose en principe d'un 
 > Source verbatim L221-28 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563170
 
 > **⚠️ Effectivité.** Cette perte du droit de rétractation **n'est valable que si la case de
-> consentement exprès + renoncement est réellement présentée et cochée au checkout (Lemon Squeezy).**
+> consentement exprès + renoncement est réellement présentée et cochée au checkout ({{VENDEUR_MOR}}).**
 > À défaut, le délai de 14 jours s'applique malgré l'accès au service. **Le propriétaire doit vérifier
-> la configuration du checkout Lemon Squeezy.** `[interprétation — à confirmer]`
+> la configuration du checkout {{VENDEUR_MOR}}.** `[interprétation — à confirmer]`
 
 **Fonctionnalité de rétractation en ligne (art. L221-21, depuis le 19/06/2026).** Lorsqu'un droit de
-rétractation s'applique, une fonctionnalité gratuite et clairement identifiable permettant de
-l'exercer est mise à disposition pendant tout le délai de 14 jours. {{INDIQUER : qui la fournit —
-l'éditeur ou Lemon Squeezy.}} `[à confirmer]`
+rétractation s'applique, une fonctionnalité gratuite et clairement identifiable permettant de l'exercer
+est mise à disposition pendant tout le délai de 14 jours. Le bouton est identifié, de manière lisible,
+par les mots **« renoncer au contrat ici »** ou une formule analogue dénuée d'ambiguïté (modalités et
+libellé fixés par l'art. D221-5, décret n°2026-3). {{VENDEUR_RETRACTATION_RESP}} `[à confirmer]`
+<!-- {{VENDEUR_RETRACTATION_RESP}} : indiquer qui fournit la fonctionnalité — l'éditeur ou le MoR ({{VENDEUR_MOR}}). -->
 
 ## Article 7 — Garanties
 
@@ -114,9 +118,10 @@ Le médiateur compétent est :
 - Adresse : {{MEDIATEUR_ADRESSE}}
 - Site internet : {{MEDIATEUR_SITE}}
 
-> Source L612-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032224762 —
+> Source L612-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032224805 —
+> source L616-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032224762 —
 > obligation d'information R616-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032808378
-> `[interprétation — selon la répartition MoR, l'obligation peut peser sur Lemon Squeezy ; à trancher.]`
+> `[interprétation — selon la répartition MoR, l'obligation peut peser sur {{VENDEUR_MOR}} ; à trancher.]`
 
 Plateforme européenne de règlement en ligne des litiges (RLL) : https://ec.europa.eu/consumers/odr
 

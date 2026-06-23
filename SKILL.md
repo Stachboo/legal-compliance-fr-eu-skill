@@ -44,7 +44,7 @@ binding legal advice (this produces sourced drafts a lawyer validates).
 
 | Need | Template | Primary source |
 |---|---|---|
-| Identification éditeur/hébergeur | `templates/mentions-legales.md` | LCEN art. 6-III ; C. conso L111-1 |
+| Identification éditeur/hébergeur | `templates/mentions-legales.md` | LCEN art. 1-1 (loi SREN 2024-449) ; C. conso L111-1 |
 | Conditions de **vente** (paiement, abo, rétractation) | `templates/cgv.md` (+ `terms.md` EN) | C. conso L111-1, L221-5/18/21/28, L612-1/616-1 |
 | Conditions d'**utilisation** | `templates/cgu.md` | contractuel (pas d'obligation légale unique) |
 | Vie privée / données | `templates/politique-confidentialite.md` (+ `privacy-policy.md` EN) | RGPD art. 13-14 ; CNIL |
@@ -63,5 +63,5 @@ binding legal advice (this produces sourced drafts a lawyer validates).
 - Claiming "aucune collecte de données" while running auth/analytics → false & non-RGPD; describe real
   processing + legal basis instead.
 - Treating a Merchant-of-Record setup as if the editor is the seller (or vice-versa) without analysis.
-- Letting a **professional** editor stay pseudonymous under LCEN 6-III-2 (that exemption is for
+- Letting a **professional** editor stay pseudonymous under LCEN art. 1-1 (II) (that exemption is for
   **non-professionals** only).

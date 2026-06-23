@@ -3,13 +3,13 @@
 > Chaque ligne = une obligation rattachée à son texte. Détail des URL dans `sources.md`.
 
 ## Mentions légales — `templates/mentions-legales.md`
-Source : **LCEN art. 6-III** ; C. conso L111-1.
+Source : **LCEN art. 1-1** (rédaction issue de la loi SREN n°2024-449) ; sanctions **art. 1-2** ; C. conso L111-1.
 - Identité de l'éditeur : nom/raison sociale, **forme juridique**, adresse, **SIRET/RCS**, capital (société).
 - **N° TVA intracommunautaire** (ou mention franchise art. 293 B CGI).
 - **Directeur de la publication**.
 - Moyen de **contact direct** (email + idéalement téléphone).
 - **Hébergeur** : nom, adresse, téléphone.
-- ⚠️ La pseudonymité (6-III-2) est réservée à l'éditeur **non professionnel** ; un vendeur d'abonnements
+- ⚠️ La pseudonymité (art. 1-1 (II)) est réservée à l'éditeur **non professionnel** ; un vendeur d'abonnements
   est **professionnel** → identité complète probable. `[interprétation]`
 
 ## CGV — `templates/cgv.md` (+ `terms.md` EN)

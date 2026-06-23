@@ -50,7 +50,7 @@ conformes à l'article 28 du RGPD :
 - **Supabase** — authentification et stockage (e-mail, nom).
 - **Vercel** — hébergement et mesure d'audience anonyme.
 - **Sentry** — supervision des erreurs.
-- **Lemon Squeezy** — traitement des paiements (en tant que Merchant of Record).
+- **{{VENDEUR_MOR}}** — traitement des paiements (en tant que Merchant of Record).
 
 _(Adapter cette liste à la réalité ; supprimer ou ajouter selon les outils réellement utilisés.)_
 

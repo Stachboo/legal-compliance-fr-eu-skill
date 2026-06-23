@@ -1,7 +1,8 @@
 # Merchant of Record (Lemon Squeezy, Paddle…) — répartition des obligations
 
 > Sources : Lemon Squeezy MoR (https://docs.lemonsqueezy.com/help/payments/merchant-of-record) ;
-> LCEN art. 6 ; RGPD ; C. conso. Les lignes `[interpr.]` sont des lectures à faire confirmer par un juriste.
+> LCEN art. 1-1 (rédaction issue de la loi SREN n°2024-449) ; RGPD ; C. conso. Les lignes `[interpr.]`
+> sont des lectures à faire confirmer par un juriste.
 
 ## Fait sourcé
 Un **Merchant of Record** (MoR) est le **revendeur légal** du produit. Au checkout, le contrat de vente
@@ -15,7 +16,7 @@ est conclu **entre le client final et le MoR**, pas avec l'éditeur du site. Le 
 | Vendeur au sens C. conso (contrat, garanties) | **MoR** `[interpr.]` | Le client achète au MoR, partie contractante au checkout. |
 | Rétractation L221-28 + case de renoncement | **À configurer côté MoR** `[interpr.]` | C'est le vendeur (MoR) qui recueille le consentement exprès + renoncement. **Vérifier la case au checkout.** |
 | Bouton de rétractation en ligne (L221-21, 19/06/2026) | **MoR** si vendeur `[interpr.]` | Obligation pesant sur le pro qui conclut le contrat via l'interface. Vérifier que le MoR la fournit. |
-| Mentions légales du **site** (LCEN art. 6) | **Éditeur du site** | La LCEN vise l'éditeur du service en ligne, distinct du vendeur. |
+| Mentions légales du **site** (LCEN art. 1-1) | **Éditeur du site** | La LCEN vise l'éditeur du service en ligne, distinct du vendeur. |
 | RGPD (compte, email, analytics) | **Éditeur** (responsable de traitement) | Les données collectées par le site sont traitées par l'éditeur. |
 | Cookies/traceurs sur le site | **Éditeur** | Le dépôt a lieu sur le domaine de l'éditeur. |
 | Médiation de la consommation (L612-1) | **Incertitude** `[interpr.]` | Si le MoR est le vendeur, l'obligation peut peser sur lui ; mais l'éditeur reste prestataire → prudence. |

@@ -38,7 +38,7 @@ with Regulation (EU) 2016/679 (GDPR) and the French Data Protection Act. The Fre
 
 Your data may be processed by the following processors under GDPR art. 28 agreements:
 **Supabase** (auth & storage of email/name), **Vercel** (hosting & anonymous analytics),
-**Sentry** (error monitoring), **Lemon Squeezy** (payment processing, as Merchant of Record).
+**Sentry** (error monitoring), **{{VENDEUR_MOR}}** (payment processing, as Merchant of Record).
 _(Adjust to actual tooling.)_
 
 ## 4. International transfers

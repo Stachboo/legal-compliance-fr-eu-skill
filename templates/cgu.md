@@ -6,7 +6,7 @@
   (identité, données, vente) sont traitées dans mentions-legales.md, politique-confidentialite.md
   et cgv.md, vers lesquels ce document renvoie.
   SOURCES OFFICIELLES (URL + article) pour les renvois :
-  - LCEN art. 6 — identification (renvoi mentions légales) :
+  - LCEN art. 1-1 (rédaction issue de la loi SREN n°2024-449) — identification (renvoi mentions légales) :
     https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000801164
   - RGPD art. 13 — données (renvoi politique de confidentialité).
   ⚠️ FAIRE VALIDER PAR UN JURISTE. Remplir les {{PLACEHOLDERS}}.

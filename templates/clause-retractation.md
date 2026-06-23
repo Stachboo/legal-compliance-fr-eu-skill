@@ -11,7 +11,7 @@
     https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032887061
   - C. conso art. L221-21 (mod. ordonnance n°2026-2, en vigueur 19/06/2026) — fonctionnalité de
     rétractation en ligne obligatoire.
-  ⚠️ La case de consentement DOIT être présentée et cochée AU CHECKOUT (Lemon Squeezy) pour que le
+  ⚠️ La case de consentement DOIT être présentée et cochée AU CHECKOUT ({{VENDEUR_MOR}}) pour que le
   renoncement soit valable. À défaut, le délai de 14 jours s'applique. FAIRE VALIDER PAR UN JURISTE.
 -->
 
@@ -19,7 +19,7 @@
 
 ## A. Texte légal verbatim — Code de la consommation, art. L221-28
 
-Le droit de rétractation ne peut être exercé, notamment, pour les contrats :
+Le droit de rétractation ne peut être exercé pour les contrats :
 
 > **1°** « De fourniture de services pleinement exécutés avant la fin du délai de rétractation et, si
 > le contrat soumet le consommateur à une obligation de payer, dont l'exécution a commencé avec son
@@ -37,7 +37,7 @@ _Source verbatim : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI00004
 ## B. Clause de consentement exprès à insérer AU PAIEMENT (case à cocher)
 
 > Cette case doit être **décochée par défaut**, distincte de l'acceptation des CGV, et **réellement
-> présentée** sur la page de paiement Lemon Squeezy. `[interprétation — vérifier la config Lemon Squeezy]`
+> présentée** sur la page de paiement {{VENDEUR_MOR}}. `[interprétation — vérifier la config {{VENDEUR_MOR}}]`
 
 **Modèle de libellé de la case (FR) :**
 
@@ -63,8 +63,11 @@ _Source verbatim : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI00004
 
 **Fonctionnalité de rétractation en ligne (art. L221-21, depuis le 19/06/2026) :** lorsque le droit de
 rétractation s'applique, une fonctionnalité gratuite et clairement identifiable permettant de
-l'exercer est mise à disposition pendant tout le délai. {{INDIQUER qui la fournit (éditeur / Lemon
-Squeezy) et le libellé du bouton, ex. « Résilier le contrat ici ».}} `[à confirmer]`
+l'exercer est mise à disposition pendant tout le délai. Le bouton est identifié, de manière lisible,
+par les mots **« renoncer au contrat ici »** ou une formule analogue dénuée d'ambiguïté (modalités et
+libellé fixés par l'art. D221-5, décret n°2026-3). {{VENDEUR_RETRACTATION_RESP}}
+`[à confirmer]`
+<!-- {{VENDEUR_RETRACTATION_RESP}} : indiquer qui fournit la fonctionnalité — l'éditeur ou le MoR ({{VENDEUR_MOR}}). -->
 
 ## D. Formulaire-type de rétractation — verbatim (annexe à l'art. R221-1)
 
@@ -100,7 +103,7 @@ _Source verbatim du modèle : https://www.legifrance.gouv.fr/codes/article_lc/LE
 
 ## E. Note Merchant of Record
 
-Le vendeur légal au sens du Code de la consommation étant **Lemon Squeezy** (Merchant of Record), c'est
+Le vendeur légal au sens du Code de la consommation étant **{{VENDEUR_MOR}}** (Merchant of Record), c'est
 **à lui** qu'incombe en pratique le recueil du consentement/renoncement au checkout et, le cas échéant,
-le remboursement. **Vérifier que le checkout Lemon Squeezy implémente bien la case de la section B et la
-fonctionnalité de la section C.** `[interprétation — répartition à confirmer, voir 00-README §3]`
+le remboursement. **Vérifier que le checkout {{VENDEUR_MOR}} implémente bien la case de la section B et la
+fonctionnalité de la section C.** `[interprétation — répartition à confirmer, voir ../references/merchant-of-record.md]`

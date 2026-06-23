@@ -47,7 +47,7 @@ checklist.md             # reusable compliance audit
    lawyer-validation points.
 
 ## Sources
-See `references/sources.md`. Primary: LCEN art. 6 · C. conso L111-1, L221-5/18/21/28, L221-3, L612-1/616-1,
+See `references/sources.md`. Primary: LCEN art. 1-1 (loi SREN 2024-449) · C. conso L111-1, L221-5/18/21/28, L221-3, L612-1/616-1,
 R221-1 · RGPD art. 13-14 · CNIL (cookies, transparence) · service-public.fr.
 
 ## License
