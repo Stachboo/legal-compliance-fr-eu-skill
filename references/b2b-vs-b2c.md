@@ -19,6 +19,17 @@ cas précis, invoquer l'information précontractuelle et la rétractation comme 
 `[interprétation — l'application aux contrats purement à distance (vs hors établissement) est débattue ;
 à confirmer par un juriste]`.
 
+### Appliquer la condition (1) « hors activité principale » — heuristique
+Le test décisif pour un SaaS générique (outil dev, productivité, marketing…) : **l'outil fait-il partie
+du cœur de métier de l'acheteur ?** Pour un outil *transverse* (un cleaner de métadonnées, un gestionnaire
+de tâches), **presque tout acheteur non-spécialiste est « hors activité principale »** — donc la condition (1)
+est souvent remplie pour les TPE clientes. Conséquence : un SaaS **self-serve** (paiement sans vérification
+de l'effectif ni de l'activité) **ne peut pas garantir l'absence de clients L221-3** → ne jamais écrire un
+déni absolu de rétractation ; utiliser `{{CLAUSE_B2B}}` (carve-out L221-3) et **recueillir la qualité pro
+au checkout** (raison sociale + SIRET/TVA + déclaration d'usage professionnel). `[interprétation]`
+**Limite** : le SIRET/TVA ne révèle **pas l'effectif** (condition ii, ≤ 5 salariés) — collecter le SIRET
+ne « règle » donc pas L221-3, il documente seulement la qualité professionnelle sans prouver le seuil.
+
 ## Conséquences pratiques pour les templates
 | Cible | CGV | Rétractation | Médiation conso | Mentions précontractuelles renforcées |
 |---|---|---|---|---|

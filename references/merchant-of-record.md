@@ -21,6 +21,16 @@ est conclu **entre le client final et le MoR**, pas avec l'éditeur du site. Le 
 | Cookies/traceurs sur le site | **Éditeur** | Le dépôt a lieu sur le domaine de l'éditeur. |
 | Médiation de la consommation (L612-1) | **Incertitude** `[interpr.]` | Si le MoR est le vendeur, l'obligation peut peser sur lui ; mais l'éditeur reste prestataire → prudence. |
 
+## Sans Merchant of Record : l'éditeur EST le vendeur (ex. Stripe en direct)
+Un simple **prestataire de paiement** (Stripe, PayPal Checkout standard…) n'est **pas** un MoR : il
+encaisse pour le compte de l'éditeur, qui reste le **vendeur légal**. Dans ce cas, **toute la colonne
+« MoR » du tableau retombe sur l'éditeur** : contrat de vente, TVA et facturation, garanties,
+recueil du **renoncement** (L221-28) au checkout, **bouton de rétractation en ligne** (L221-21),
+**médiation** (L612-1). Côté templates : remplacer chaque `{{VENDEUR_MOR}}` par `{{EDITEUR_NOM}}` et
+**supprimer** le bloc « Vendeur (Merchant of Record) » des CGV et des mentions légales. Vérifier le
+statut réel du prestataire : Stripe propose aussi « Merchant of Record » via certains montages — c'est
+le **rôle contractuel effectif** qui tranche, pas le nom de l'outil. `[interprétation — à confirmer]`
+
 ## Règle d'honnêteté épistémique
 La frontière exacte **MoR ⇆ éditeur en droit français** n'est tranchée par **aucun texte unique** ; les
 CGU du MoR règlent la relation MoR↔éditeur, pas l'opposabilité au consommateur français. **À faire

@@ -12,8 +12,11 @@
 - [ ] Liens vers tous ces documents dans le **footer**
 
 ## Identité de l'éditeur 🧑‍💼
-- [ ] `{{EDITEUR_NOM}}`, `{{EDITEUR_STATUT}}`, `{{EDITEUR_ADRESSE}}`, `{{SIRET}}/{{RCS}}`, `{{TVA_INTRA}}`
+- [ ] **Master switch pro / non-pro** tranché : édition monétisée → professionnel (identité complète) ;
+  blog/perso non monétisé → non professionnel (`mentions-legales-non-pro.md`, seul l'hébergeur publié)
+- [ ] `{{EDITEUR_NOM}}`, `{{EDITEUR_STATUT}}`, `{{EDITEUR_ADRESSE}}`, `{{SIRET}}/{{RCS}}`, `{{CAPITAL}}` (société), `{{TVA_INTRA}}`
 - [ ] `{{EMAIL_CONTACT}}` (cohérent avec le domaine), `{{TELEPHONE}}`, `{{DIRECTEUR_PUBLICATION}}`
+- [ ] Données manquantes obligatoires laissées en `[À FOURNIR : …]` (jamais inventées) et listées au handoff
 - [ ] Hébergeur(s) : `{{HEBERGEUR_NOM/ADRESSE/TEL}}`
 - [ ] Décision **pseudonymat** : un éditeur **professionnel** ne peut probablement pas rester anonyme (LCEN art. 1-1 (II)). `[interprétation]`
 

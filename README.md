@@ -20,9 +20,11 @@ rétractation) anchored on French law. This skill fills that gap — with a stri
 | Document | Template | EN version |
 |---|---|---|
 | Mentions légales | `templates/mentions-legales.md` | — |
+| Mentions légales — éditeur **non professionnel** | `templates/mentions-legales-non-pro.md` | — |
 | CGV (vente, abo, rétractation) | `templates/cgv.md` | `templates/terms.md` |
 | CGU | `templates/cgu.md` | — |
 | Politique de confidentialité (RGPD) | `templates/politique-confidentialite.md` | `templates/privacy-policy.md` |
+| Politique de confidentialité — site **sans compte** (audience seule / formulaire) | `templates/politique-confidentialite-minimale.md` | — |
 | Cookies & consentement | `templates/cookies-consentement.md` | — |
 | Clause de renoncement + formulaire R221-1 | `templates/clause-retractation.md` | — |
 
@@ -36,7 +38,7 @@ references/
   merchant-of-record.md  # Lemon Squeezy/Paddle: seller-vs-editor obligation split
   b2b-vs-b2c.md          # when consumer law applies between professionals (L221-3)
   sources.md             # index of every official text used
-templates/               # the 8 parameterized documents
+templates/               # the parameterized documents (incl. non-pro & minimal-privacy variants)
 checklist.md             # reusable compliance audit
 ```
 

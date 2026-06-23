@@ -44,6 +44,12 @@
 ## Données personnelles / cookies
 - **RGPD art. 13-14** + **CNIL** — information et transparence.
   https://www.cnil.fr/fr/conformite-rgpd-information-des-personnes-et-transparence
+- **CJUE, *Breyer*, C‑582/14 (19/10/2016)** — une **adresse IP est une donnée personnelle** même
+  traitée de façon transitoire → une mesure d'audience « sans cookie » traite tout de même des données
+  personnelles ; interdit le claim « aucune collecte ».
+  https://curia.europa.eu/juris/liste.jsf?num=C-582/14
+- **RGPD art. 11** — traitement ne nécessitant pas l'identification : si le responsable ne peut pas
+  réidentifier la personne, certains droits s'exercent différemment (pertinent pour un site sans compte).
 - **Art. 82 loi Informatique et Libertés** + lignes directrices/recommandation **CNIL cookies** —
   consentement aux traceurs (refuser doit être aussi simple qu'accepter).
   https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies

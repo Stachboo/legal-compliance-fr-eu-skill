@@ -13,6 +13,9 @@
   NOTE pseudonymat : LCEN art. 1-1 (II) autorise un éditeur NON professionnel à ne publier que
   l'hébergeur. Un professionnel qui vend des abonnements doit publier son identité complète
   [interprétation — à confirmer par un juriste]. Remplir les {{PLACEHOLDERS}}.
+  ➜ ÉDITEUR NON PROFESSIONNEL (blog/site perso non monétisé) : utiliser plutôt
+  `mentions-legales-non-pro.md`. Les sections 5 (Médiation) et 6 (Vente) ci-dessous ne s'appliquent
+  QU'À un site qui vend — les supprimer sinon.
   NOTE sanctions : le défaut d'identification est puni (LCEN art. 1-2) jusqu'à 1 an d'emprisonnement +
   75 000 € d'amende (375 000 € pour une personne morale).
   ⚠️ FAIRE VALIDER PAR UN JURISTE AVANT MISE EN LIGNE.
@@ -38,6 +41,8 @@ Le site **{{SITE_NOM}}** est édité par :
 - **Adresse e-mail :** {{EMAIL_CONTACT}}
 - **Téléphone :** {{TELEPHONE}}
 - **Numéro d'immatriculation (SIRET / RCS) :** {{SIRET}} / {{RCS}}
+- **Capital social :** {{CAPITAL}} _(sociétés uniquement — mention obligatoire ; supprimer la ligne pour
+  une entreprise individuelle)_
 - **Numéro de TVA intracommunautaire :** {{TVA_INTRA}}
   _(ou, si franchise en base : « TVA non applicable, art. 293 B du CGI »)_
 - **Directeur de la publication :** {{DIRECTEUR_PUBLICATION}}
@@ -49,16 +54,18 @@ Le site **{{SITE_NOM}}** est édité par :
 
 ## 2. Hébergement
 
-Le site est hébergé par les prestataires suivants :
+Le site est hébergé par le(s) prestataire(s) suivant(s) _(un seul hébergeur suffit ; en ajouter si la
+stack en compte plusieurs — front/API et back-end/base de données)_ :
 
-- **Hébergeur (front-end / API) :** {{HEBERGEUR_NOM}}
+- **Hébergeur :** {{HEBERGEUR_NOM}}
   - Adresse : {{HEBERGEUR_ADRESSE}}
   - Téléphone : {{HEBERGEUR_TEL}}
-- **Hébergeur (back-end / base de données) :** {{HEBERGEUR_BACKEND_NOM}}
+- _(le cas échéant)_ **Hébergeur (back-end / base de données) :** {{HEBERGEUR_BACKEND_NOM}}
   - Adresse : {{HEBERGEUR_BACKEND_ADRESSE}}
 
-_(Exemple — adapter : front/API = Vercel Inc. ; back-end = Supabase — vérifier les adresses à jour.
-[exemple — adapter à votre stack])_
+_(Le nom, l'adresse et le téléphone de chaque hébergeur sont obligatoires (LCEN art. 1-1). Si non
+communiqués : `[À FOURNIR : hébergeur — nom/adresse/téléphone]`. Exemples fréquents à vérifier selon
+votre stack : Vercel Inc., Supabase, OVHcloud, Scaleway, GitHub Inc. — adapter, ne pas présumer.)_
 
 ## 3. Propriété intellectuelle
 
@@ -71,18 +78,25 @@ autorisée est interdite.
 Le traitement des données personnelles est décrit dans la
 [Politique de confidentialité](./politique-confidentialite.md), conformément au RGPD.
 
-## 5. Médiation de la consommation
+## 5. Médiation de la consommation _(uniquement si le site vend — supprimer sinon)_
 
 Conformément aux articles L616-1 et R616-1 du Code de la consommation, les informations relatives au
 médiateur de la consommation figurent dans les [Conditions Générales de Vente](./cgv.md).
 Médiateur compétent : **{{MEDIATEUR_NOM}}** — {{MEDIATEUR_SITE}}.
+`[interprétation — sous Merchant of Record, l'obligation de médiation peut peser sur le vendeur (MoR)
+plutôt que sur l'éditeur ; à trancher par un juriste, voir ../references/merchant-of-record.md]`
 
-## 6. Vente et paiement
+## 6. Vente et paiement _(uniquement si le site vend — supprimer sinon)_
 
 Les abonnements payants sont commercialisés via **{{VENDEUR_MOR}}**, agissant en qualité de **Merchant
 of Record** (vendeur légal). Les conditions de vente, la TVA et la facturation sont régies par les
 [Conditions Générales de Vente](./cgv.md).
 `[interprétation — répartition MoR à confirmer, voir ../references/merchant-of-record.md]`
+<!-- SANS MoR (éditeur vendeur direct, ex. Stripe) : remplacer cette section par « Les abonnements sont
+vendus directement par {{EDITEUR_NOM}} ; voir les CGV. » -->
+<!-- {{VENDEUR_MOR}} est le vendeur (Merchant of Record) ; sa propre identité légale figure dans ses
+conditions, distincte de celle de l'éditeur. `[interprétation — l'opportunité de republier l'identité du
+MoR ici est à confirmer]` -->
 
 ## 7. Contact
 

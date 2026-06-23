@@ -11,6 +11,9 @@ Source : **LCEN art. 1-1** (rédaction issue de la loi SREN n°2024-449) ; sanct
 - **Hébergeur** : nom, adresse, téléphone.
 - ⚠️ La pseudonymité (art. 1-1 (II)) est réservée à l'éditeur **non professionnel** ; un vendeur d'abonnements
   est **professionnel** → identité complète probable. `[interprétation]`
+- **Master switch pro / non-pro** : si l'édition n'est **pas** professionnelle (blog/site perso non
+  monétisé), seul l'hébergeur est obligatoire (art. 1-1 (II)) → `templates/mentions-legales-non-pro.md`.
+  Un particulier **qui monétise** (pub, affiliation, dons réguliers, vente) redevient professionnel.
 
 ## CGV — `templates/cgv.md` (+ `terms.md` EN)
 Source : C. conso **L111-1, L221-5, L221-18, L221-21, L221-28, L612-1/616-1**.
@@ -28,7 +31,10 @@ Source : C. conso **L111-1, L221-5, L221-18, L221-21, L221-28, L612-1/616-1**.
 Source : **RGPD art. 13-14** ; CNIL.
 - Identité + contact du **responsable de traitement** (et DPO le cas échéant).
 - **Finalités** et **bases légales** de chaque traitement.
-- Catégories de données ; **destinataires / sous-traitants** (auth, analytics, erreurs, paiement).
+- Catégories de données ; **destinataires / sous-traitants** (auth, analytics, erreurs, paiement,
+  **formulaire de contact** ex. Formspree → souvent un transfert hors UE à documenter).
+- ⚠️ Un simple **formulaire de contact** (sans compte ni base) suffit à déclencher le RGPD : c'est un
+  traitement (e-mail + message). Site sans compte → `templates/politique-confidentialite-minimale.md`.
 - **Transferts hors UE** + garanties (CCT / Data Privacy Framework) — fréquent (US : Vercel, Supabase…).
 - **Durées de conservation**.
 - **Droits** des personnes (accès, rectification, effacement, opposition, portabilité) + comment les exercer.
@@ -40,6 +46,9 @@ Source : **art. 82 LIL** + recommandation **CNIL**.
 - Information claire avant dépôt des traceurs non essentiels.
 - **Consentement** préalable ; **refuser aussi simple qu'accepter** ; choix conservé et révocable.
 - Liste des traceurs, finalités, durées ; les traceurs strictement nécessaires sont exemptés.
+- ⚠️ **Pas de cookie ⇒ pas de bandeau.** Une mesure d'audience **sans cookie** et conforme aux conditions
+  d'exemption CNIL (au seul service de l'éditeur, sans suivi inter-sites) n'impose **aucun bandeau** de
+  consentement. Décrire malgré tout le traitement + sa base dans la politique de confidentialité. `[interprétation]`
 
 ## Clause de rétractation — `templates/clause-retractation.md`
 Source : C. conso **L221-28** + annexe **R221-1**.

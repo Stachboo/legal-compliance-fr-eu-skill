@@ -34,7 +34,7 @@ personnel, conformément au Règlement (UE) 2016/679 (RGPD) et à la loi Informa
 |---|---|---|---|
 | Création de compte / authentification | E-mail, nom (via Google OAuth / Supabase) | Permettre la connexion et l'accès au service | **Exécution du contrat** (art. 6.1.b) |
 | Gestion de l'abonnement premium | Statut d'abonnement, identifiant client paiement | Fournir les fonctionnalités payantes | **Exécution du contrat** (art. 6.1.b) |
-| Mesure d'audience anonyme | Données agrégées/anonymes (Vercel Analytics) | Statistiques de fréquentation | **Intérêt légitime** ou exemption si réellement anonyme `[interprétation — voir cookies]` |
+| Mesure d'audience | IP + agent utilisateur traités de façon transitoire ; statistiques agrégées (ex. Vercel Analytics, Plausible — sans cookie) | Statistiques de fréquentation | **Intérêt légitime** (art. 6.1.f) ou exemption de consentement si configurée conforme CNIL `[interprétation — voir cookies ; une mesure sans cookie peut être sans bandeau]` |
 | Suivi des erreurs techniques | Logs d'erreur (Sentry) | Stabilité et sécurité du service | **Intérêt légitime** (art. 6.1.f) |
 | Cookies/traceurs non exemptés | cf. [Cookies & consentement](./cookies-consentement.md) | cf. ce document | **Consentement** (art. 6.1.a) |
 
@@ -48,11 +48,14 @@ Vos données peuvent être traitées par les sous-traitants suivants, dans le ca
 conformes à l'article 28 du RGPD :
 
 - **Supabase** — authentification et stockage (e-mail, nom).
-- **Vercel** — hébergement et mesure d'audience anonyme.
+- **Vercel** — hébergement et mesure d'audience (sans cookie).
+- **Plausible** — mesure d'audience sans cookie (hébergée dans l'UE) _(exemple alternatif courant)_.
 - **Sentry** — supervision des erreurs.
 - **{{VENDEUR_MOR}}** — traitement des paiements (en tant que Merchant of Record).
 
-_(Adapter cette liste à la réalité ; supprimer ou ajouter selon les outils réellement utilisés.)_
+_(Exemples — ADAPTER à la réalité : supprimer/ajouter selon les outils réellement utilisés. Un site
+sans compte ni base peut n'avoir qu'un outil d'audience et/ou un formulaire de contact — dans ce cas,
+utiliser plutôt `politique-confidentialite-minimale.md`.)_
 
 ## 4. Transferts hors Union européenne
 
@@ -77,6 +80,10 @@ moment (sans effet rétroactif). Vous pouvez aussi définir des **directives pos
 > Source : https://www.cnil.fr/fr/passer-laction/les-droits-des-personnes-sur-leurs-donnees
 
 Pour exercer ces droits : **{{DPO_OU_CONTACT_RGPD}}**. Nous répondons dans un délai d'un mois.
+
+> Si le site ne conserve **aucune donnée permettant de vous identifier** (pas de compte), il peut nous
+> être impossible de relier une demande à une personne sans informations complémentaires (**RGPD
+> art. 11**). `[à adapter selon la réalité du traitement]`
 
 ## 7. Réclamation auprès de la CNIL
 

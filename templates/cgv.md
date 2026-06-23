@@ -19,6 +19,10 @@
     (ex. https://docs.lemonsqueezy.com/help/payments/merchant-of-record)
   ⚠️ Le rôle MoR ({{VENDEUR_MOR}}) déplace une partie des obligations « vendeur » sur le MoR — voir
   ../references/merchant-of-record.md. Ces CGV sont rédigées en « miroir » et renvoient au MoR comme vendeur légal.
+  ⚠️ SANS Merchant of Record (l'éditeur vend en DIRECT, ex. Stripe) : remplacer chaque {{VENDEUR_MOR}}
+  par {{EDITEUR_NOM}}, SUPPRIMER le bloc « Vendeur (Merchant of Record) » de l'Article 1, et c'est
+  l'éditeur qui recueille le renoncement (Art. 6) et fournit le bouton de rétractation L221-21.
+  ⚠️ B2B / mixte : conserver l'Article 6 bis ({{CLAUSE_B2B}}) ; site strictement B2C : le supprimer.
   ⚠️ FAIRE VALIDER PAR UN JURISTE AVANT MISE EN LIGNE. Remplir les {{PLACEHOLDERS}}.
 -->
 
@@ -98,6 +102,31 @@ est mise à disposition pendant tout le délai de 14 jours. Le bouton est identi
 par les mots **« renoncer au contrat ici »** ou une formule analogue dénuée d'ambiguïté (modalités et
 libellé fixés par l'art. D221-5, décret n°2026-3). {{VENDEUR_RETRACTATION_RESP}} `[à confirmer]`
 <!-- {{VENDEUR_RETRACTATION_RESP}} : indiquer qui fournit la fonctionnalité — l'éditeur ou le MoR ({{VENDEUR_MOR}}). -->
+
+<!-- {{CLAUSE_B2B}} — REPÈRE DE BLOC (pas une valeur à remplir) : CONSERVER cet article pour un site
+B2B/mixte ; le SUPPRIMER en entier pour un site strictement B2C. -->
+## Article 6 bis — Clientèle professionnelle (B2B)
+
+_(À conserver si le service s'adresse, même en partie, à des acheteurs professionnels ; supprimer pour
+un site strictement B2C. ⚠️ Même un vendeur qui se déclare « B2B pur » mais vend en **self-serve** doit
+conserver ce bloc : l'exception L221-3 reste possible — voir ../references/b2b-vs-b2c.md.)_
+
+Le droit de rétractation de 14 jours (art. L221-18) est une protection réservée au **consommateur** et
+ne s'applique pas, en principe, aux contrats conclus entre professionnels (art. liminaire et L221-3 du
+Code de la consommation, *a contrario*).
+
+**Par exception (art. L221-3),** un client professionnel en bénéficie néanmoins lorsque **les deux
+conditions cumulatives** sont réunies : (i) l'objet du contrat **n'entre pas dans le champ de son
+activité principale**, et (ii) il emploie **cinq salariés ou moins**. Dans ce seul cas, il dispose de
+14 jours pour se rétracter, sauf renonciation expresse (art. L221-28 — voir Article 6).
+
+En souscrivant, le Client professionnel déclare agir dans le cadre de son activité professionnelle.
+{{À_VÉRIFIER : recueillir au paiement la qualité professionnelle (raison sociale + SIRET/TVA) afin de
+pouvoir se prévaloir du régime B2B.}}
+
+> Source : C. conso art. L221-3 (https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032226882).
+> `[interprétation — l'application de L221-3 aux contrats purement à distance (vs hors établissement) est
+> débattue ; à confirmer par un juriste — voir ../references/b2b-vs-b2c.md]`
 
 ## Article 7 — Garanties
 
